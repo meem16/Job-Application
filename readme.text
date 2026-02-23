@@ -1,0 +1,22 @@
+1. What is the difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll?
+Ans:getElementById() → Selects one element using an ID.
+getElementsByClassName() → Selects all elements with the same class
+querySelector() → Selects the first matching element using a CSS selector
+querySelectorAll() → Selects all matching elements using CSS selectors
+
+2. How do you create and insert a new element into the DOM?
+Ans: Create the element using , Add content/attributes ,Insert it using methods like
+
+3. What is Event Bubbling? And how does it work?
+Ans: Event Bubbling is a process where an event starts on the target (child) element and then propagates
+ upward through its parent elements up to the document.
+
+4. What is Event Delegation in JavaScript? Why is it useful?
+Ans:Event Delegation is when you attach a single event listener to a parent element to handle events on its 
+child elements.
+Useful because: saves memory, easier to manage, and works for dynamically added elements.
+
+
+5. What is the difference between preventDefault() and stopPropagation() methods?
+Ans:preventDefault() Stops the event’s default action (link click, form submit)
+stopPropagation() Stops the event from bubbling or capturing to parent elements

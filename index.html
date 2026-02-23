@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Application Tracker</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<div class="max-w-5xl mx-auto p-6">
+
+  <!-- Header -->
+  <h1 class="text-2xl font-semibold mb-6">Job Application Tracker</h1>
+
+  <!-- Dashboard -->
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+    <div class="dashboard-card">
+      <p class="label">Total</p>
+      <p id="totalCount" class="count">0</p>
+    </div>
+    <div class="dashboard-card">
+      <p class="label">Interview</p>
+      <p id="interviewCount" class="count text-green-600">0</p>
+    </div>
+    <div class="dashboard-card">
+      <p class="label">Rejected</p>
+      <p id="rejectedCount" class="count text-red-600">0</p>
+    </div>
+  </div>
+
+  <!-- Section Header -->
+  <div class="flex justify-between items-center mb-4">
+    <h2 class="font-semibold">Available Jobs</h2>
+    <span id="sectionCount" class="text-sm text-slate-500"></span>
+  </div>
+
+  <!-- Tabs -->
+  <div class="flex gap-2 mb-6">
+    <button class="tab active" data-tab="all">All</button>
+    <button class="tab" data-tab="interview">Interview</button>
+    <button class="tab" data-tab="rejected">Rejected</button>
+  </div>
+
+  <!-- Jobs -->
+  <div id="jobsContainer" class="space-y-4"></div>
+
+  <!-- Empty -->
+  <div
+  id="emptyState"
+  class="hidden bg-white border rounded-lg py-24 flex flex-col items-center justify-center"
+>
+  <div class="mb-4">
+    <img src="img/jobs.png" alt="">
+  </div>
+
+  <h3 class="text-lg font-semibold text-slate-800">
+    No jobs available
+  </h3>
+  <p class="text-sm text-slate-500 mt-1">
+    Check back soon for new job opportunities
+  </p>
+</div>
+
+</div>
+
+<script src="javascrip.js"></script>
+</body>
+</html>
